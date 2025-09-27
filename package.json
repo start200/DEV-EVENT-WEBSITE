@@ -1,0 +1,21 @@
+{
+  "name": "dev-event-website",
+  "version": "1.0.0",
+  "description": "A website for the development event scheduled on September 27, 2025.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'"
+  },
+  "keywords": [
+    "event",
+    "development",
+    "website"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
